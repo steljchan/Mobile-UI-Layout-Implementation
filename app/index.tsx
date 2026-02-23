@@ -123,7 +123,6 @@ export default function App() {
         <Modal transparent animationType="fade" visible={modalVisible}>
           <View style={styles.modalOverlay}>
             <View style={styles.modalContainer}>
-              {/* HEADER TIPIS TANPA TEXT */}
               <View style={styles.modalHeaderThin} />
 
               {/* BODY */}
