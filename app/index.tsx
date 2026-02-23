@@ -158,7 +158,8 @@ const styles = StyleSheet.create({
   /* HEADER */
   topHeader: {
     backgroundColor: "#AEE3F5",
-    paddingVertical: 22,
+    paddingTop: 40,
+    paddingBottom: 15,
     alignItems: "center",
   },
 
@@ -257,7 +258,7 @@ const styles = StyleSheet.create({
   /* BOTTOM BUTTON */
   bottomButton: {
     backgroundColor: "#6EC6FF",
-    padding: 20,
+    padding: 25,
     alignItems: "center",
     marginTop: 65,
     shadowColor: "#000",
